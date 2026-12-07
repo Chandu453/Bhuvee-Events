@@ -781,3 +781,22 @@ footer {
   .form-row { grid-template-columns: 1fr; gap: 0; }
   .form-actions .btn { width: 100%; }
 }
+
+.event-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 780px;
+  margin: 0 auto 26px;
+}
+.event-details div {
+  padding: 16px;
+  border: 1px solid rgba(255,255,255,.36);
+  border-radius: 16px;
+  background: rgba(255,255,255,.09);
+}
+.event-details dt { font-weight: 700; margin-bottom: 4px; }
+.event-details dd { margin: 0; }
+@media (max-width: 680px) {
+  .event-details { grid-template-columns: 1fr; max-width: 400px; }
+}
