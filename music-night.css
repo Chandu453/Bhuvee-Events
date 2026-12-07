@@ -1,13 +1,3 @@
-.music-night {
-  --show-ink: #fff8eb;
-  --show-muted: #ded0bc;
-  --show-gold: #f2cb83;
-  --show-line: #5d4931;
-  background: #17130f;
-  color: var(--show-ink);
-  color-scheme: dark;
-}
-
 .show-header, .show-main {
   width: min(1380px, calc(100% - clamp(32px, 7vw, 112px)));
   margin-inline: auto;
@@ -19,14 +9,14 @@
   align-items: center;
   gap: 12px;
   padding-block: 12px;
-  border-bottom: 1px solid var(--show-line);
+  border-bottom: 1px solid var(--line);
 }
 
 .show-brand, .show-home {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--show-ink);
+  color: var(--ink);
   font-weight: 700;
   text-decoration: none;
 }
@@ -36,11 +26,11 @@
   justify-content: center;
   min-height: 44px;
   padding: 6px 12px;
-  border: 1px solid #987545;
+  border: 1px solid var(--muted);
   border-radius: 8px;
   white-space: nowrap;
 }
-.show-home:hover { background: #352719; }
+.show-home:hover { background: var(--panel); }
 
 .show-main { padding-block: clamp(20px, 3vw, 42px); }
 .show-overview {
@@ -56,7 +46,7 @@
   height: auto;
   border-radius: 14px;
 }
-.show-date { color: var(--show-gold); font-weight: 700; margin: 0 0 8px; }
+.show-date { color: var(--muted); font-weight: 700; margin: 0 0 8px; }
 .show-info h1 {
   color: inherit;
   font-size: clamp(2rem, 3.6vw, 3.65rem);
@@ -65,12 +55,12 @@
   text-wrap: balance;
   margin: 0;
 }
-.show-info h1 span { color: var(--show-gold); white-space: nowrap; }
-.show-intro { margin: 12px 0 18px; color: var(--show-muted); }
+.show-intro { margin: 12px 0 18px; color: var(--muted); }
 
 .show-ticket {
-  background: #2a2118;
-  border: 1px solid var(--show-line);
+  background: var(--event-surface);
+  color: var(--event-ink);
+  border: 1px solid var(--event-line);
   border-radius: 14px;
   padding: clamp(14px, 2vw, 22px);
 }
@@ -84,30 +74,30 @@
 .show-ticket h2 { font-size: 1.05rem; margin: 0; }
 .show-ticket p { margin: 0 0 8px; }
 .show-price strong { font-size: 1.8rem; }
-.show-ticket .show-status { color: var(--show-gold); font-weight: 700; margin: 12px 0 8px; }
+.show-ticket .show-status { color: var(--event-gold); font-weight: 700; margin: 12px 0 8px; }
 .show-button {
   display: block;
-  border-radius: 8px;
+  border-radius: 999px;
   padding: 12px;
-  background: var(--show-gold);
-  color: #21170d;
+  background: var(--event-gold);
+  color: var(--event-action-ink);
   font-weight: 800;
   text-align: center;
   text-decoration: none;
 }
-.show-button:hover { background: #ffe1ac; }
-.music-night a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.show-button:hover { background: var(--event-gold-hover); }
+.show-ticket a:focus-visible { outline-color: var(--event-ink); }
 
 .show-details {
-  border-top: 1px solid var(--show-line);
+  border-top: 1px solid var(--line);
   margin-top: 20px;
   padding-top: 16px;
   line-height: 1.5;
 }
 .show-details h2 { font-size: 1.15rem; margin: 0 0 8px; }
-.show-details p, .show-details ul { margin: 0 0 8px; color: var(--show-muted); }
+.show-details p, .show-details ul { margin: 0 0 8px; color: var(--muted); }
 .show-details ul { padding-left: 20px; }
-.show-details a { color: var(--show-gold); }
+.show-details a { color: var(--ink); }
 
 @media (max-width: 760px) {
   .show-overview { grid-template-columns: minmax(0, 1fr); }
