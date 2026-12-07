@@ -74,9 +74,9 @@
 .show-ticket h2 { font-size: 1.05rem; margin: 0; }
 .show-ticket p { margin: 0 0 8px; }
 .show-price strong { font-size: 1.8rem; }
-.show-ticket .show-status { color: var(--event-accent); font-weight: 700; margin: 12px 0 8px; }
 .show-button {
   display: block;
+  margin-top: 12px;
   border-radius: 999px;
   padding: 12px;
   background: var(--event-action);
