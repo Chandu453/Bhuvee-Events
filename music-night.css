@@ -74,18 +74,18 @@
 .show-ticket h2 { font-size: 1.05rem; margin: 0; }
 .show-ticket p { margin: 0 0 8px; }
 .show-price strong { font-size: 1.8rem; }
-.show-ticket .show-status { color: var(--event-gold); font-weight: 700; margin: 12px 0 8px; }
+.show-ticket .show-status { color: var(--event-accent); font-weight: 700; margin: 12px 0 8px; }
 .show-button {
   display: block;
   border-radius: 999px;
   padding: 12px;
-  background: var(--event-gold);
+  background: var(--event-action);
   color: var(--event-action-ink);
   font-weight: 800;
   text-align: center;
   text-decoration: none;
 }
-.show-button:hover { background: var(--event-gold-hover); }
+.show-button:hover { background: var(--event-action-hover); }
 .show-ticket a:focus-visible { outline-color: var(--event-ink); }
 
 .show-details {

@@ -1,11 +1,12 @@
 :root {
-  --event-gold: #f2cb83;
-  --event-gold-hover: #ffe1ac;
-  --event-surface: radial-gradient(ellipse at top, #352717, #1b1511 70%);
-  --event-line: #6c5332;
-  --event-ink: #fffaee;
-  --event-muted: #e9ddca;
-  --event-action-ink: #21170d;
+  --event-accent: #e9d5ff;
+  --event-action: #fff;
+  --event-action-hover: #f3e8ff;
+  --event-surface: linear-gradient(120deg, var(--purple), var(--magenta-deep));
+  --event-line: rgba(255, 255, 255, .28);
+  --event-ink: #fff;
+  --event-muted: #fbf3ff;
+  --event-action-ink: #4c1d95;
   --purple: #6d28d9;
   --violet: #8b5cf6;
   --magenta: #ec4899;
@@ -344,12 +345,12 @@ h1 span {
   margin-top: 12px;
 }
 
-.next-event .eyebrow { color: var(--event-gold); }
+.next-event .eyebrow { color: var(--event-accent); }
 .next-event h2 { margin: 0 0 10px; font-size: clamp(1.5rem, 3vw, 2rem); }
 .next-event p { color: var(--event-muted); max-width: 560px; margin: 0 auto 16px; }
-.next-event .btn.primary { background: var(--event-gold); color: var(--event-action-ink); box-shadow: none; }
+.next-event .btn.primary { background: var(--event-action); color: var(--event-action-ink); box-shadow: none; }
 
-.next-event .btn.primary:hover { background: var(--event-gold-hover); }
+.next-event .btn.primary:hover { background: var(--event-action-hover); }
 
 .section-title {
   text-align: center;
