@@ -55,12 +55,12 @@
         </div>
         <div class="form-row">
           <label>
-            Phone number <span aria-hidden="true">*</span>
-            <input name="phone" type="tel" required autocomplete="tel" placeholder="+1 XXX XXX XXXX" />
+            Phone number <span hidden aria-hidden="true">*</span>
+            <input name="phone" type="tel" autocomplete="tel" placeholder="+1 XXX XXX XXXX" />
           </label>
           <label>
-            Email <span aria-hidden="true">*</span>
-            <input name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+            Email <span hidden aria-hidden="true">*</span>
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.com" />
           </label>
         </div>
         <div class="form-row">
@@ -70,6 +70,7 @@
               <option value="" selected disabled>Select an occasion</option>
               <option>Engagement / Proposal</option>
               <option>Baby Shower / Seemantham</option>
+              <option>Pooja / Housewarming</option>
               <option>Birthday</option>
               <option>Community Event</option>
               <option>Decor Rentals</option>
@@ -116,6 +117,23 @@
       const form = document.getElementById('inquiry-form');
       const status = form.querySelector('.form-status');
 
+      const {preferred, phone, email, occasion} = form.elements;
+      const requested = new URLSearchParams(location.search).get('occasion');
+      if (requested && [...occasion.options].some(option => option.value === requested)) {
+        occasion.value = requested;
+      }
+      function updateRequirements() {
+        for (const input of [phone, email]) {
+          input.required = preferred.value.toLowerCase() === input.name;
+          input.labels[0].querySelector('span').hidden = !input.required;
+          input.removeAttribute('aria-invalid');
+        }
+      }
+      preferred.addEventListener('change', updateRequirements);
+      window.addEventListener('pageshow', updateRequirements);
+      form.addEventListener('reset', () => queueMicrotask(updateRequirements));
+      updateRequirements();
+
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         const f = new FormData(form);
@@ -135,8 +153,8 @@
         const missing = [];
         if (!d.name) missing.push(['name', 'your name']);
         if (!d.preferred) missing.push(['preferred', 'preferred way to reach out']);
-        if (!d.phone) missing.push(['phone', 'phone number']);
-        if (!d.email) missing.push(['email', 'email']);
+        if (d.preferred === 'Phone' && !d.phone) missing.push(['phone', 'phone number']);
+        if (d.preferred === 'Email' && !d.email) missing.push(['email', 'email']);
         if (!d.occasion) missing.push(['occasion', 'occasion']);
         if (missing.length) {
           missing.forEach(m => form.querySelector('[name=' + m[0] + ']').setAttribute('aria-invalid', 'true'));
@@ -154,7 +172,7 @@
             subject: 'Website inquiry: ' + d.occasion + ' from ' + d.name,
             name: d.name,
             phone: d.phone,
-            email: d.email,
+            ...(d.email ? { email: d.email } : {}),
             preferred_contact: d.preferred,
             occasion: d.occasion,
             event_date: d.date,

@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css?v=25" />
   <script defer src="gallery.js?v=15"></script>
-  <link rel="stylesheet" href="pages.css?v=2" />
+  <link rel="stylesheet" href="pages.css?v=6" />
 </head>
 <body>
   <a class="skip-link" href="#top">Skip to main content</a>
@@ -42,28 +42,34 @@
       <h2 class="sr-only">Featured decor</h2>
       <div class="festival-films">
         <section id="housewarming" aria-labelledby="housewarming-title">
-          <div class="film-frame" style="--cover:url('media/photos/housewarming.jpg')">
-            <video preload="none" muted playsinline loop controls width="540" height="960" poster="media/photos/housewarming.jpg" src="media/videos/housewarming.mp4?v=2" aria-label="Housewarming Decor highlights with the floral backdrop, entrance and altar"></video>
-          </div>
           <h3 id="housewarming-title">Housewarming Decor</h3>
+          <div class="film-frame" style="--cover:url('media/photos/housewarming.jpg')">
+            <button type="button" class="style-preview" aria-label="Play Housewarming Decor video"><img src="media/photos/housewarming.jpg" alt="" /><span aria-hidden="true">▶</span></button>
+            <video hidden preload="none" muted playsinline loop controls width="540" height="960" poster="media/photos/housewarming.jpg" src="media/videos/housewarming.mp4?v=2" aria-label="Housewarming Decor highlights with the floral backdrop, entrance and altar"></video>
+          </div>
+          <a class="style-inquiry" href="contact.html?occasion=Pooja%20%2F%20Housewarming" aria-label="Inquire about this style for Housewarming Decor">Inquire about this style →</a>
         </section>
         <section id="pooja" aria-labelledby="pooja-title">
-          <div class="film-frame" style="--cover:url('media/photos/pooja.jpg')">
-            <video preload="none" loop muted playsinline controls width="1080" height="1918" poster="media/photos/pooja.jpg" src="media/videos/pooja.mp4?v=2" aria-label="Pooja altar with flower garlands, brass lamps and rangoli"></video>
-          </div>
           <h3 id="pooja-title">Pooja Decor</h3>
+          <div class="film-frame" style="--cover:url('media/photos/pooja.jpg')">
+            <button type="button" class="style-preview" aria-label="Play Pooja Decor video"><img src="media/photos/pooja.jpg" alt="" /><span aria-hidden="true">▶</span></button>
+            <video hidden preload="none" loop muted playsinline controls width="1080" height="1918" poster="media/photos/pooja.jpg" src="media/videos/pooja.mp4?v=2" aria-label="Pooja altar with flower garlands, brass lamps and rangoli"></video>
+          </div>
+          <a class="style-inquiry" href="contact.html?occasion=Pooja%20%2F%20Housewarming" aria-label="Inquire about this style for Pooja Decor">Inquire about this style →</a>
           <span id="vratham" aria-hidden="true"></span>
         </section>
         <section id="diwali" aria-labelledby="diwali-title">
+          <h3 id="diwali-title">Diwali Decor (OTA)</h3>
           <div class="film-frame" style="--cover:url('media/photos/ota-cover.jpg')">
-            <video preload="none" loop muted playsinline controls  width="1280" height="960" aria-label="OTA Diwali decor, group photo and event poster" poster="media/photos/ota-cover.jpg" src="media/videos/ota-slideshow.mp4?v=5"></video>
+            <button type="button" class="style-preview" aria-label="Play Diwali Decor (OTA) video"><img src="media/photos/ota-cover.jpg" alt="" /><span aria-hidden="true">▶</span></button>
+            <video hidden preload="none" loop muted playsinline controls  width="1280" height="960" aria-label="OTA Diwali decor, group photo and event poster" poster="media/photos/ota-cover.jpg" src="media/videos/ota-slideshow.mp4?v=5"></video>
           </div>
-          <h3 id="diwali-title">Diwali Decor</h3>
-          <p>OTA (Ottawa Telugu Association)</p>
+          <a class="style-inquiry" href="contact.html?occasion=Community%20Event" aria-label="Inquire about this style for Diwali Decor (OTA)">Inquire about this style →</a>
         </section>
       </div>
       <div class="festival-films">
         <div class="spot-tile">
+          <h3>Beach Proposal</h3>
           <div class="carousel">
             <div class="carousel-track">
               <div class="carousel-slide">
@@ -86,10 +92,11 @@
             <button class="carousel-btn next" aria-label="Next slide">›</button>
             <div class="carousel-dots"></div>
           </div>
-          <h3>Beach Proposal</h3>
+          <a class="style-inquiry" href="contact.html?occasion=Engagement%20%2F%20Proposal" aria-label="Inquire about this style for Beach Proposal">Inquire about this style →</a>
         </div>
 
         <div class="spot-tile" id="engagement">
+          <h3>Engagement</h3>
           <div class="carousel">
             <div class="carousel-track">
               <div class="carousel-slide">
@@ -118,10 +125,11 @@
             <button class="carousel-btn next" aria-label="Next slide">›</button>
             <div class="carousel-dots"></div>
           </div>
-          <h3>Engagement</h3>
+          <a class="style-inquiry" href="contact.html?occasion=Engagement%20%2F%20Proposal" aria-label="Inquire about this style for Engagement">Inquire about this style →</a>
         </div>
 
         <div class="spot-tile" id="peacock">
+          <h3>Seemantham Ceremony</h3>
           <div class="carousel">
             <div class="carousel-track">
               <div class="carousel-slide">
@@ -153,12 +161,13 @@
             <button class="carousel-btn next" aria-label="Next slide">›</button>
             <div class="carousel-dots"></div>
           </div>
-          <h3>Seemantham Ceremony</h3>
+          <a class="style-inquiry" href="contact.html?occasion=Baby%20Shower%20%2F%20Seemantham" aria-label="Inquire about this style for Seemantham Ceremony">Inquire about this style →</a>
         </div>
 
       </div>
       <div class="festival-films">
         <div class="spot-tile">
+          <h3>Gender Reveal</h3>
           <div class="carousel">
             <div class="carousel-track">
               <div class="carousel-slide">
@@ -178,10 +187,11 @@
             <button class="carousel-btn next" aria-label="Next slide">›</button>
             <div class="carousel-dots"></div>
           </div>
-          <h3>Gender Reveal</h3>
+          <a class="style-inquiry" href="contact.html?occasion=Baby%20Shower%20%2F%20Seemantham" aria-label="Inquire about this style for Gender Reveal">Inquire about this style →</a>
         </div>
 
         <div class="spot-tile" id="birthday">
+          <h3>Birthday Celebration</h3>
           <div class="carousel">
             <div class="carousel-track">
               <div class="carousel-slide">
@@ -213,13 +223,14 @@
             <button class="carousel-btn next" aria-label="Next slide">›</button>
             <div class="carousel-dots"></div>
           </div>
-          <h3>Birthday Celebration</h3>
+          <a class="style-inquiry" href="contact.html?occasion=Birthday" aria-label="Inquire about this style for Birthday Celebration">Inquire about this style →</a>
         </div>
         <div class="spot-tile" id="gold-floral">
+          <h3>Gold Floral Photo Booth</h3>
           <a class="gold-photo" href="media/photos/gold-floral.jpg">
             <img loading="lazy" src="media/photos/gold-floral.jpg" alt="Gold sequin backdrop with oversized paper flowers, lanterns and a wooden bench">
           </a>
-          <h3>Gold Floral Photo Booth</h3>
+          <a class="style-inquiry" href="contact.html?occasion=Decor%20Rentals" aria-label="Inquire about this style for Gold Floral Photo Booth">Inquire about this style →</a>
         </div>
       </div>
     </section>
@@ -270,6 +281,15 @@
     © 2026 Bhuvee Events. Designing Moments, Crafting Memories.
   </footer>
   <script>
+    document.querySelectorAll('.style-preview').forEach(button => {
+      const video = button.nextElementSibling;
+      button.addEventListener('click', () => {
+        button.hidden = true;
+        video.hidden = false;
+        video.focus();
+        video.play().catch(() => { video.controls = true; });
+      });
+    });
     // Video files already contain the logo. Only brand the poster until playback.
     document.querySelectorAll('#decor video').forEach(video => {
       const frame = video.parentElement;
