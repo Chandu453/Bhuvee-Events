@@ -15,8 +15,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=14" />
+  <link rel="stylesheet" href="style.css?v=27" />
 
+  <link rel="stylesheet" href="pages.css?v=3" />
+  <style>
+    #clips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin:30px 0}
+    #clips a{display:block;grid-column:span 2}
+    #clips img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:9px;display:block}
+    .recap{grid-template-columns:54% 1fr}
+    .recap img{display:block;max-width:none}
+    @media(max-width:900px){#clips a:nth-child(n){grid-column:auto}.recap{grid-template-columns:1fr}#clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){#clips{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#top">Skip to main content</a>
@@ -35,7 +45,7 @@
   <main id="top">
     <p><a href="events.html#past">← Back to Past Events</a></p>
     <article class="panel recap">
-      <img src="media/photos/live-music-square.png" alt="Bhuvee Events concert artwork">
+      <a href="media/photos/night-duet.webp"><img src="media/photos/night-duet.webp" alt="Two singers performing under the Bhuvee Events sign" loading="eager"></a>
       <div>
         <p class="eyebrow">Past event · Ottawa</p>
         <h1 class="page-heading">Live Music, Karaoke &amp; DJ Night</h1>
@@ -44,6 +54,17 @@
         <a class="btn primary" href="contact.html#connect">Get future event updates →</a>
       </div>
     </article>
+    <section aria-labelledby="night-title">
+      <h2 id="night-title">Highlights from Celebrations</h2>
+      <div id="clips">
+        <a href="media/photos/night-karaoke.webp"><img src="media/photos/night-karaoke.webp" alt="Four guests sharing microphones on the karaoke stage" loading="lazy"></a>
+        <a href="media/photos/night-vocal.webp"><img src="media/photos/night-vocal.webp" alt="Singer performing against a gold sequin backdrop" loading="lazy"></a>
+        <a href="media/photos/night-chorus.webp"><img src="media/photos/night-chorus.webp" alt="Three friends laughing and singing together" loading="lazy"></a>
+        <a href="media/photos/night-party.webp"><img src="media/photos/night-party.webp" alt="Guests raising their hands on the dance floor" loading="lazy"></a>
+        <a href="media/photos/night-floor.webp"><img src="media/photos/night-floor.webp" alt="Guests dancing under colourful lights" loading="lazy"></a>
+        <a href="media/photos/night-group.webp"><img src="media/photos/night-group.webp" alt="Guests and performers together at Celebrations after DJ Night" loading="lazy"></a>
+      </div>
+    </section>
   </main>
   <footer>
     © 2026 Bhuvee Events. Designing Moments, Crafting Memories.

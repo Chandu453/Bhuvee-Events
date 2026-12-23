@@ -1008,3 +1008,9 @@ main h2 {font-size:clamp(28px,3vw,42px);margin:0 0 16px}
 #highlights video[poster*="event4-"], #highlights img[src*="event5-"] {filter:saturate(.80) brightness(1.04)}
 
 #highlights video[poster$="-focus.jpg"] {filter:none}
+
+/* Frame the performers in the wide slides, keeping the originals in the gallery. */
+.showcase[data-gallery="events"] a img.gallery-photo{object-fit:cover}
+.showcase[data-gallery="events"] img[src$="event1-a.jpg"]{object-position:50% 53%}
+.showcase[data-gallery="events"] img[src$="event1-b.jpg"]{object-position:50% 54%}
+.showcase[data-gallery="events"] a img[src$="mana-swaram.svg"]{object-fit:contain;background:#0d0907;filter:none}

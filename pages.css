@@ -89,3 +89,23 @@ main .invite a.btn.primary[href*="contact"]:hover{color:#211105}
 @media(max-width:600px){
   #highlights .recap-row .film-frame:last-child{grid-column:auto;aspect-ratio:4/5}
 }
+#highlights.panel{display:block}
+.event-filter{display:flex;flex-wrap:wrap;gap:10px 20px;margin:18px 0 24px;font-size:14px}
+.event-filter a{color:var(--muted);text-decoration:none;padding:6px 0}
+#highlights:not(:has(:target)) .event-filter a:first-child,
+#mana-swaram:target a[href="#mana-swaram"],#dj-night:target{color:var(--gold);text-decoration:underline;text-underline-offset:6px}
+#dj-night{scroll-margin-top:105px}
+#mana-swaram{scroll-margin-top:24px}
+#mana-swaram:target ~ .event-media .dj,
+#highlights:has(#dj-night:target) :is(.event-media .film-frame:not(.dj),.telugu-line){display:none}
+.event-media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#highlights .event-media .film-frame{aspect-ratio:1.45;grid-column:auto}
+#highlights .event-media img{object-fit:cover}
+@media(max-width:760px){
+.event-media{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#highlights .event-media .film-frame{aspect-ratio:1.15}
+.event-filter{gap:6px 12px;font-size:13px}
+}
+
+#highlights .event-media .film-frame:has(video){background:#080706}
+#highlights .event-media .film-frame:has(video)::before{display:none}
